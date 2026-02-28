@@ -6,7 +6,7 @@
 	"author": "riccardogiorato <https://riccardogiorato.com/>",
 	"license": "MIT",
 	"dependencies": {
-		"vercel": "^28.4.12"
+		"vercel": "^50.25.4"
 	},
 	"scripts": {
 		"setup": "vercel login && vercel link",
